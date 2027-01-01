@@ -1,0 +1,19 @@
+# build outputs / caches
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.pdb
+
+# local runtime config (may contain personal API keys / email)
+HanHuaWang/config.json
+
+# 开发用本地工具/备份与工作区数据，不随仓库发布
+/tools/
+/.workbuddy/
+
+# 大体积 BepInEx 6 IL2CPP 组件按 <25 MB 切成 .001/.002… 分包入库（运行时自动拼回）
+# 完整 zip 只在本地使用，不入库
+HanHuaWang/assets/BepInEx6_IL2CPP.zip
+HanHuaWang/assets/BepInEx6_IL2CPP_x86.zip
